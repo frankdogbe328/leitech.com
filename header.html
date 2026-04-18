@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Leitech Systems Solution — Integrated solar, security and smart infrastructure solutions across Ghana and West Africa.">
+  <title>Leitech Systems Solution – Ghana</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ── CURSOR ── -->
+<div class="cur" id="cur"></div>
+<div class="cur-ring" id="curRing"></div>
+
+<!-- ============================================================
+     MOBILE MENU
+     ============================================================ -->
+<div class="mob-menu" id="mobMenu">
+  <button class="mob-close" onclick="closeMob()">&#215;</button>
+  <a href="index.html"      onclick="closeMob()">Home</a>
+  <a href="about.html"     onclick="closeMob()">About</a>
+  <a href="services.html"  onclick="closeMob()">Services</a>
+  <a href="gallery.html"   onclick="closeMob()">Gallery</a>
+  <a href="government.html" onclick="closeMob()">Institutions</a>
+  <a href="faq.html"       onclick="closeMob()">FAQ</a>
+  <a href="contact.html"   onclick="closeMob()">Contact</a>
+  <a href="contact.html"   onclick="closeMob()" style="color:var(--gold);border:1px solid var(--gold);padding:0.6rem 1.8rem;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.14em;">Get a Quote</a>
+  <div class="mob-tagline">Inspire · Innovate · Secure</div>
+</div>
+
+<!-- ============================================================
+     NAV
+     ============================================================ -->
+<nav id="nav">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-main">LEI<em>TECH</em></div>
+    <div class="nav-logo-sub">Systems Solution</div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="government.html">Institutions</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="contact.html" class="nav-btn">Get a Quote</a></li>
+  </ul>
+  <button class="nav-ham" onclick="openMob()" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
